@@ -1,0 +1,18 @@
+data["name"]  # "pikachu"
+
+# Sprite (image URL)
+data["sprites"]["front_default"]
+# "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/25.png"
+
+# Types (a Pokemon can have 1 or 2 types)
+types = [t["type"]["name"] for t in data["types"]]
+# ["electric"]
+
+# Base stats
+stats = {s["stat"]["name"]: s["base_stat"] for s in data["stats"]}
+# {"hp": 35, "attack": 55, "defense": 40,
+#  "special-attack": 50, "special-defense": 50, "speed": 90}
+
+# Move names (these are attacks, not abilities)
+move_names = [m["move"]["name"] for m in data["moves"]]
+# ["mega-punch", "pay-day", "thunder-punch", ...]
